@@ -2,7 +2,7 @@
 
 # Dr. Tuğba Akman
 
-**Professor of Applied Mathematics**<br>
+**Professor of Mathematics**<br>
 Department of Software Engineering · University of Turkish Aeronautical Association · Ankara, Türkiye
 
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0003--1206--2287-0072B2?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0000-0003-1206-2287)
