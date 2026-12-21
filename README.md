@@ -2,7 +2,7 @@
 
 # Hi, I'm Tuğba Akman 👋
 
-**Professor of Applied Mathematics, Department of Software Engineering, University of Turkish Aeronautical Association (Ankara, Türkiye). **
+**Professor of Applied Mathematics at Department of Software Engineering, University of Turkish Aeronautical Association (Ankara, Türkiye).**
 
 ## 📚 Research
 - PhD in Scientific Computing, Middle East Technical University, Ankara, Türkiye (METU Thesis Award)
