@@ -9,8 +9,6 @@ Department of Software Engineering · University of Turkish Aeronautical Associa
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-profile-0072B2?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com.tr/citations?user=RgivW00AAAAJ&hl=en)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-tugbaakmantr-0072B2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tugbaakmantr/)
 
-*I use modern AI tools, carefully and openly, to read research faster, make mathematics easier to see<br>and do creative, productive research that touches people's lives.*
-
 </div>
 
 ---
@@ -58,6 +56,8 @@ Department of Software Engineering · University of Turkish Aeronautical Associa
 ![Gemini Notebook](https://img.shields.io/badge/Gemini_Notebook-0072B2?style=flat-square&logo=googlegemini&logoColor=white)
 
 ### 🤝 Principles
+
+*I use modern AI tools, carefully and openly, to read research faster, make mathematics easier to see<br>and do creative, productive research that touches people's lives.*
 
 - **Responsible AI:** I check every fact, citation and line of code an AI gives me. Personal and confidential data, including unpublished results, never goes into AI tools.
 - **Accessibility:** my figures use a colorblind-safe palette (Okabe–Ito), readable contrast and labels that do not rely on color alone.
