@@ -1,6 +1,6 @@
 <div align="center">
 
-# Tuğba Akman
+# Dr. Tuğba Akman
 
 **Professor of Applied Mathematics**<br>
 Department of Software Engineering · University of Turkish Aeronautical Association · Ankara, Türkiye
