@@ -23,8 +23,8 @@ Department of Software Engineering · University of Turkish Aeronautical Associa
 ### 🔬 Open to research collaboration
 
 - Physics-informed neural networks (PINNs) for noisy and sparse data
-- Treatment scheduling
-- Reduced-order modeling
+- Optimization of treatment scheduling for cancerous tumors
+- Reduced-order modeling with proper orthogonal decomposition
 
 ### 🎓 Teaching
 
