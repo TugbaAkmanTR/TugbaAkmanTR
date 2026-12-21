@@ -4,21 +4,20 @@
 
 **Professor of Applied Mathematics, Department of Software Engineering, University of Turkish Aeronautical Association (Ankara, Türkiye). I use modern AI tools, carefully and openly, to read research faster, make mathematics easier to see and do creative, productive research that touches people's lives.**
 
-## 🧰 Tools I use
-**Math and code:** Python · Julia · MATLAB · R · Monolix
-
-**AI tools:** Claude · Gemini Notebook
-
 ## 📚 Research
-- Optimal control, mathematical oncology and epidemiology, reduced-order modeling, discontinuous Galerkin methods and scientific machine learning (SciML)
-- 26 publications, 19 in SCI-E journals
 - PhD in Scientific Computing, Middle East Technical University, Ankara, Türkiye (METU Thesis Award)
 - Former researcher at the Oslo Centre for Biostatistics and Epidemiology, University of Oslo, Norway
+- 26 publications, 19 in SCI-E journals
+- Optimal control, mathematical oncology and epidemiology, reduced-order modeling, discontinuous Galerkin methods and scientific machine learning (SciML)
 
 ## 🔬 Open to research collaboration
-- PINNs for noisy and sparse data
+- Physics-informed neural networks (PINNs) for noisy and sparse data
 - Treatment scheduling
 - Reduced-order modeling
+
+## 🎓 Teaching
+- **Graduate:** Advanced Engineering Mathematics I · Advanced Modeling Techniques with Applications
+- **Undergraduate:** Computer Programming I (Python) · Engineering Mathematics I–II · Discrete Mathematics · Linear Algebra · Differential Equations · Probability & Statistics · Numerical Methods · Basic Modeling Techniques with Applications · Physics-Informed Neural Networks for Parameter Estimation · Senior Project I–II (Computer Engineering) · Senior Project I (Software Engineering)
 
 ## 🏅 Certificates
 - Claude 101 (Anthropic Academy, 2026)
@@ -28,6 +27,11 @@
 
 ## 🏫 Community
 - Member of the **GitHub Education teacher community**, where I take part in Teacher Discussions with other educators who teach with GitHub.
+
+## 🧰 Tools I use
+**Math and code:** Python · Julia · MATLAB · R · Monolix
+
+**AI tools:** Claude · Gemini Notebook
 
 ## 🤝 How I use AI
 I check every fact, citation and line of code an AI gives me. Personal and confidential data, including unpublished results, never goes into AI tools. Read my **[AI-use rules](https://github.com/TugbaAkmanTR/ai-use-rules)**.
