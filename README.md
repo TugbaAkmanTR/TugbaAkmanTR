@@ -2,7 +2,7 @@
 
 # Hi, I'm Tuğba Akman 👋
 
-**Professor of Applied Mathematics, Department of Software Engineering, University of Turkish Aeronautical Association (Ankara, Türkiye). I use modern AI tools, carefully and openly, to read research faster, make mathematics easier to see and do creative, productive research that touches people's lives.**
+**Professor of Applied Mathematics, Department of Software Engineering, University of Turkish Aeronautical Association (Ankara, Türkiye). **
 
 ## 📚 Research
 - PhD in Scientific Computing, Middle East Technical University, Ankara, Türkiye (METU Thesis Award)
