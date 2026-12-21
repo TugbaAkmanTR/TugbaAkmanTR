@@ -1,47 +1,67 @@
-<!-- Repository name: TugbaAkmanTR (must match your username exactly, set to Public). This replaces the older draft 01. -->
+<div align="center">
 
-# Hi, I'm Tuğba Akman 👋
+# Tuğba Akman
 
-**Professor of Applied Mathematics at Department of Software Engineering, University of Turkish Aeronautical Association (Ankara, Türkiye).**
+**Professor of Applied Mathematics**<br>
+Department of Software Engineering · University of Turkish Aeronautical Association · Ankara, Türkiye
 
-## 📚 Research
-- PhD in Scientific Computing, Middle East Technical University, Ankara, Türkiye (METU Thesis Award)
-- Former researcher at the Oslo Centre for Biostatistics and Epidemiology, University of Oslo, Norway
-- 26 publications, 19 in SCI-E journals
-- Optimal control, mathematical oncology and epidemiology, reduced-order modeling, discontinuous Galerkin methods and scientific machine learning (SciML)
+[![ORCID](https://img.shields.io/badge/ORCID-0000--0003--1206--2287-0072B2?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0000-0003-1206-2287)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-profile-0072B2?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com.tr/citations?user=RgivW00AAAAJ&hl=en)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-tugbaakmantr-0072B2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tugbaakmantr/)
 
-## 🔬 Open to research collaboration
+*I use modern AI tools, carefully and openly, to read research faster, make mathematics easier to see<br>and do creative, productive research that touches people's lives.*
+
+</div>
+
+---
+
+### 📚 Research
+
+- **PhD** in Scientific Computing, Middle East Technical University, Ankara, Türkiye (METU Thesis Award)
+- **Former researcher**, Oslo Centre for Biostatistics and Epidemiology, University of Oslo, Norway
+- **26 publications**, 19 in SCI-E journals
+- **Areas:** optimal control · mathematical oncology and epidemiology · reduced-order modeling · discontinuous Galerkin methods · scientific machine learning (SciML)
+
+### 🔬 Open to research collaboration
+
 - Physics-informed neural networks (PINNs) for noisy and sparse data
 - Treatment scheduling
 - Reduced-order modeling
 
-## 🎓 Teaching
+### 🎓 Teaching
+
 - **Graduate:** Advanced Engineering Mathematics I · Advanced Modeling Techniques with Applications
 - **Undergraduate:** Computer Programming I (Python) · Engineering Mathematics I–II · Discrete Mathematics · Linear Algebra · Differential Equations · Probability & Statistics · Numerical Methods · Basic Modeling Techniques with Applications · Physics-Informed Neural Networks for Parameter Estimation · Senior Project I–II (Computer Engineering) · Senior Project I (Software Engineering)
 
-## 🏅 Certificates
-- Claude 101 (Anthropic Academy, 2026)
-- Machine Learning Specialization (Coursera, 2022): Supervised Machine Learning: Regression and Classification · Advanced Learning Algorithms · Unsupervised Learning, Recommenders, Reinforcement Learning
-- Python ile Veri Bilimi ve Makine Öğrenmesi Eğitimi (Data Science and Machine Learning with Python), 61 hours, in Turkish (Istanbul University Continuing Education Center, 2023)
-- Eğiticinin Eğitimi (Train the Trainer), 144 hours, in Turkish (Sakarya University Continuing Education Center, 2021)
+### 🏅 Certificates
 
-## 🏫 Community
-- Member of the **GitHub Education teacher community**, where I take part in Teacher Discussions with other educators who teach with GitHub.
+- **Claude 101**, Anthropic Academy (2026)
+- **Machine Learning Specialization**, Coursera (2022): Supervised Machine Learning: Regression and Classification · Advanced Learning Algorithms · Unsupervised Learning, Recommenders, Reinforcement Learning
+- **Python ile Veri Bilimi ve Makine Öğrenmesi Eğitimi** (Data Science and Machine Learning with Python), 61 hours, in Turkish, Istanbul University Continuing Education Center (2023)
+- **Eğiticinin Eğitimi** (Train the Trainer), 144 hours, in Turkish, Sakarya University Continuing Education Center (2021)
 
-## 🧰 Tools I use
-**Math and code:** Python · Julia · MATLAB · R · Monolix
+### 🏫 Community
 
-**AI tools:** Claude · Gemini Notebook
+- Member of the **GitHub Education teacher community** (Teacher Discussions)
 
-## 🤝 How I use AI
-I check every fact, citation and line of code an AI gives me. Personal and confidential data, including unpublished results, never goes into AI tools. Read my **[AI-use rules](https://github.com/TugbaAkmanTR/ai-use-rules)**.
+### 🧰 Tools
 
-## ♿ Accessibility
-My figures use a colorblind-safe palette (Okabe–Ito), readable contrast and labels that do not rely on color alone.
+**Math and code**<br>
+![Python](https://img.shields.io/badge/Python-1A1A1A?style=flat-square&logo=python&logoColor=white)
+![Julia](https://img.shields.io/badge/Julia-1A1A1A?style=flat-square&logo=julia&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-1A1A1A?style=flat-square)
+![R](https://img.shields.io/badge/R-1A1A1A?style=flat-square&logo=r&logoColor=white)
+![Monolix](https://img.shields.io/badge/Monolix-1A1A1A?style=flat-square)
 
-## 📫 Contact
-[LinkedIn](https://www.linkedin.com/in/tugbaakmantr/) · [ORCID](https://orcid.org/0000-0003-1206-2287) · [Google Scholar](https://scholar.google.com.tr/citations?user=RgivW00AAAAJ&hl=en)
+**AI tools**<br>
+![Claude](https://img.shields.io/badge/Claude-0072B2?style=flat-square&logo=claude&logoColor=white)
+![Gemini Notebook](https://img.shields.io/badge/Gemini_Notebook-0072B2?style=flat-square&logo=googlegemini&logoColor=white)
+
+### 🤝 Principles
+
+- **Responsible AI:** I check every fact, citation and line of code an AI gives me. Personal and confidential data, including unpublished results, never goes into AI tools.
+- **Accessibility:** my figures use a colorblind-safe palette (Okabe–Ito), readable contrast and labels that do not rely on color alone.
 
 ---
 
-*Drafted with help from Claude (Anthropic), then reviewed and edited by me.*
+<sub>Drafted with help from Claude (Anthropic), then reviewed and edited by me.</sub>
