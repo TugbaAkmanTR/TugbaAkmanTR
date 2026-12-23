@@ -34,6 +34,7 @@ Department of Software Engineering · University of Turkish Aeronautical Associa
 ### 🏅 Certificates
 
 - **Claude 101**, Anthropic Academy (2026)
+- **AI Fluency: Framework & Foundations**, Anthropic Academy (2026)
 - **Machine Learning Specialization**, Coursera (2022): Supervised Machine Learning: Regression and Classification · Advanced Learning Algorithms · Unsupervised Learning, Recommenders, Reinforcement Learning
 - **Python ile Veri Bilimi ve Makine Öğrenmesi Eğitimi** (Data Science and Machine Learning with Python), 61 hours, in Turkish, Istanbul University Continuing Education Center (2023)
 - **Eğiticinin Eğitimi** (Train the Trainer), 144 hours, in Turkish, Sakarya University Continuing Education Center (2021)
